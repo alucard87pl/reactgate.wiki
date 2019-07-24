@@ -1,3 +1,4 @@
 - [ ] Actual SGC Computer dialing with automated gate-spinning and glyph locking
 - [ ] Known Address list
 - [ ] Randomly generated list of valid addresses
+- [ ] 8th and 9th chevrons
